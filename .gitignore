@@ -8,3 +8,14 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Generated plots
+plots/
+
+# Pictures generated from older code versions
+error_vs_pressure_loss.png
+Measurement_2026_04_10_14_35_01_Wasserglycerin_3.37mPas_60mlmin_viscosity_plot.png
+Measurement_2026_04_10_14_36_01_Wasserglycerin_3.37mPas_80mlmin_viscosity_plot.png
+Measurement_2026_04_20_16_32_22_Wasserglycerin_8.26mPas_80mlmin_viscosity_plot.png
+Measurement_2026_04_20_16_36_07_Wasserglycerin_8.26mPas_60mlmin_viscosity_plot.png
+Measurement_2026_04_20_16_40_20_Wasserglycerin_8.26mPas_90mlmin_viscosity_plot.png
